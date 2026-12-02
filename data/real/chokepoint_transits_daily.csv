@@ -6999,3 +6999,59 @@ transit_date,chokepoint_code,portwatch_id,portwatch_name,n_container,n_cargo,n_t
 2026-11-22,MALACC,chokepoint5,Malacca Strait,65,155,233,1981737
 2026-11-22,ORESUN,chokepoint10,Oresund Strait,2,26,36,625
 2026-11-22,SUEZ,chokepoint1,Suez Canal,15,21,33,897222
+2026-11-23,BABMND,chokepoint4,Bab el-Mandeb Strait,7,15,25,237918
+2026-11-23,BOSPOR,chokepoint3,Bosporus Strait,6,35,51,38074
+2026-11-23,DOVER,chokepoint9,Dover Strait,45,138,220,878523
+2026-11-23,GIBRAL,chokepoint8,Gibraltar Strait,48,113,147,1578102
+2026-11-23,HORMUZ,chokepoint6,Strait of Hormuz,0,0,1,0
+2026-11-23,MALACC,chokepoint5,Malacca Strait,59,149,212,1774087
+2026-11-23,ORESUN,chokepoint10,Oresund Strait,4,31,36,5811
+2026-11-23,SUEZ,chokepoint1,Suez Canal,8,29,51,239917
+2026-11-24,BABMND,chokepoint4,Bab el-Mandeb Strait,9,19,28,337078
+2026-11-24,BOSPOR,chokepoint3,Bosporus Strait,8,49,64,51500
+2026-11-24,DOVER,chokepoint9,Dover Strait,30,95,159,828169
+2026-11-24,GIBRAL,chokepoint8,Gibraltar Strait,31,101,138,1039024
+2026-11-24,HORMUZ,chokepoint6,Strait of Hormuz,0,0,0,0
+2026-11-24,MALACC,chokepoint5,Malacca Strait,51,146,217,1703395
+2026-11-24,ORESUN,chokepoint10,Oresund Strait,4,28,35,5796
+2026-11-24,SUEZ,chokepoint1,Suez Canal,14,26,41,831862
+2026-11-25,BABMND,chokepoint4,Bab el-Mandeb Strait,6,19,29,204349
+2026-11-25,BOSPOR,chokepoint3,Bosporus Strait,4,30,43,17290
+2026-11-25,DOVER,chokepoint9,Dover Strait,26,109,168,847689
+2026-11-25,GIBRAL,chokepoint8,Gibraltar Strait,31,80,125,917901
+2026-11-25,HORMUZ,chokepoint6,Strait of Hormuz,0,1,1,0
+2026-11-25,MALACC,chokepoint5,Malacca Strait,68,148,216,1973813
+2026-11-25,ORESUN,chokepoint10,Oresund Strait,2,27,38,8127
+2026-11-25,SUEZ,chokepoint1,Suez Canal,17,29,38,1128463
+2026-11-26,BABMND,chokepoint4,Bab el-Mandeb Strait,5,23,30,100575
+2026-11-26,BOSPOR,chokepoint3,Bosporus Strait,4,33,59,32815
+2026-11-26,DOVER,chokepoint9,Dover Strait,33,116,176,808440
+2026-11-26,GIBRAL,chokepoint8,Gibraltar Strait,33,100,136,956144
+2026-11-26,HORMUZ,chokepoint6,Strait of Hormuz,0,0,2,0
+2026-11-26,MALACC,chokepoint5,Malacca Strait,59,135,221,1781668
+2026-11-26,ORESUN,chokepoint10,Oresund Strait,6,30,36,5188
+2026-11-26,SUEZ,chokepoint1,Suez Canal,9,29,50,578349
+2026-11-27,BABMND,chokepoint4,Bab el-Mandeb Strait,6,17,23,257294
+2026-11-27,BOSPOR,chokepoint3,Bosporus Strait,5,39,52,32420
+2026-11-27,DOVER,chokepoint9,Dover Strait,49,133,196,1263321
+2026-11-27,GIBRAL,chokepoint8,Gibraltar Strait,25,94,133,773500
+2026-11-27,HORMUZ,chokepoint6,Strait of Hormuz,1,3,3,3627
+2026-11-27,MALACC,chokepoint5,Malacca Strait,66,150,224,2309730
+2026-11-27,ORESUN,chokepoint10,Oresund Strait,9,28,35,17300
+2026-11-27,SUEZ,chokepoint1,Suez Canal,13,24,38,1077513
+2026-11-28,BABMND,chokepoint4,Bab el-Mandeb Strait,5,11,20,200245
+2026-11-28,BOSPOR,chokepoint3,Bosporus Strait,4,24,34,16539
+2026-11-28,DOVER,chokepoint9,Dover Strait,43,104,142,1375787
+2026-11-28,GIBRAL,chokepoint8,Gibraltar Strait,34,95,140,1098361
+2026-11-28,HORMUZ,chokepoint6,Strait of Hormuz,0,2,2,0
+2026-11-28,MALACC,chokepoint5,Malacca Strait,56,128,206,1473897
+2026-11-28,ORESUN,chokepoint10,Oresund Strait,3,38,47,4190
+2026-11-28,SUEZ,chokepoint1,Suez Canal,19,28,36,875681
+2026-11-29,BABMND,chokepoint4,Bab el-Mandeb Strait,9,20,23,129619
+2026-11-29,BOSPOR,chokepoint3,Bosporus Strait,0,0,1,0
+2026-11-29,DOVER,chokepoint9,Dover Strait,39,114,157,972026
+2026-11-29,GIBRAL,chokepoint8,Gibraltar Strait,25,96,132,654749
+2026-11-29,HORMUZ,chokepoint6,Strait of Hormuz,0,3,3,0
+2026-11-29,MALACC,chokepoint5,Malacca Strait,60,146,204,1388884
+2026-11-29,ORESUN,chokepoint10,Oresund Strait,2,26,33,2223
+2026-11-29,SUEZ,chokepoint1,Suez Canal,16,32,41,1081514
