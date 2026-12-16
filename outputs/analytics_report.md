@@ -1,6 +1,6 @@
 # Freight Network Analytics — Query Results
 
-*Generated 2026-12-09 02:24 · real data through **2026-12-04***
+*Generated 2026-12-16 07:56 · real data through **2026-12-11***
 
 <details><summary><b>Port codes used in this report</b></summary>
 
@@ -87,11 +87,11 @@
 | TRANSSHIPMENT_OUT → ARRIVED          | USLGB      |            208 |         12.6  |      14.73 |              17.3 |                   1.2 |
 | DEPARTED → ARRIVED                   | USNYC      |            418 |         10.54 |      12.54 |              15.6 |                   1.2 |
 | DEPARTED → TRANSSHIPMENT_IN          | TRMER      |            582 |          3.08 |       9.04 |               9.4 |                   2.9 |
-| DEPARTED → ARRIVED                   | DEHAM      |             69 |          3.92 |       7.75 |               7.9 |                   2   |
+| DEPARTED → ARRIVED                   | DEHAM      |             68 |          3.92 |       7.75 |               7.9 |                   2   |
 | BOOKED → CARGO_RECEIVED              | SGSIN      |            210 |          3.23 |       6.04 |               7.5 |                   1.9 |
 | TRANSSHIPMENT_IN → TRANSSHIPMENT_OUT | NLRTM      |            582 |          1.25 |       6    |              13.7 |                   4.8 |
 | DEPARTED → TRANSSHIPMENT_IN          | SGSIN      |          1,437 |          4.83 |       5.92 |               6.4 |                   1.2 |
-| BOOKED → CARGO_RECEIVED              | TRMER      |            306 |          3.33 |       5.79 |               8.5 |                   1.7 |
+| BOOKED → CARGO_RECEIVED              | TRMER      |            307 |          3.33 |       5.76 |               8.5 |                   1.7 |
 | BOOKED → CARGO_RECEIVED              | EGALY      |            204 |          3.13 |       5.61 |               7.6 |                   1.8 |
 
 
@@ -101,12 +101,12 @@
 
 | segment              |   customers |   shipments |      revenue_usd |   revenue_share_pct |   class_a_customers |   class_b_customers |   class_c_customers |
 |:---------------------|------------:|------------:|-----------------:|--------------------:|--------------------:|--------------------:|--------------------:|
-| Champion             |          16 |        2658 |      4.63929e+06 |                52.4 |                  16 |                   0 |                   0 |
-| Core                 |          23 |         959 |      1.54298e+06 |                17.4 |                   7 |                  10 |                   6 |
+| Champion             |          17 |        2870 |      4.99734e+06 |                56.4 |                  17 |                   0 |                   0 |
+| Core                 |          22 |         749 |      1.19852e+06 |                13.5 |                   7 |                   9 |                   6 |
 | At Risk (high value) |          11 |         613 |      1.11686e+06 |                12.6 |                  11 |                   0 |                   0 |
-| Dormant              |          14 |         413 | 680107           |                 7.7 |                   3 |                   8 |                   3 |
-| Loyal                |          10 |         372 | 590583           |                 6.7 |                   6 |                   3 |                   1 |
-| New / Developing     |           6 |         185 | 292089           |                 3.3 |                   0 |                   4 |                   2 |
+| Dormant              |          15 |         447 | 731413           |                 8.3 |                   3 |                   9 |                   3 |
+| Loyal                |           9 |         336 | 530279           |                 6   |                   4 |                   5 |                   0 |
+| New / Developing     |           6 |         185 | 287506           |                 3.2 |                   1 |                   2 |                   3 |
 
 
 ## 05_cohort_retention
@@ -268,22 +268,22 @@
 
 | port_name   | region   | data_through        |   days_observed |   ctr_calls_per_day |   ctr_calls_yoy_pct |   cargo_kt_per_day |   cargo_yoy_pct |
 |:------------|:---------|:--------------------|----------------:|--------------------:|--------------------:|-------------------:|----------------:|
-| Nhava Sheva | Asia     | 2026-12-04 00:00:00 |              90 |                 7.9 |               112.6 |              491.1 |            41.6 |
-| Singapore   | Asia     | 2026-12-04 00:00:00 |              90 |                34.4 |               -14.6 |             2830.6 |            18.4 |
-| Gdansk      | Europe   | 2026-12-04 00:00:00 |              90 |                 2.5 |               -12.9 |              284.7 |            15   |
-| Busan       | Asia     | 2026-12-04 00:00:00 |              90 |                28.3 |               -11.5 |              416.8 |             8.5 |
-| Long Beach  | Americas | 2026-12-04 00:00:00 |              90 |                 5.4 |                 3.4 |              567.2 |             5.4 |
-| New York    | Americas | 2026-12-04 00:00:00 |              90 |                 5.6 |               -13.4 |              284.5 |             1.1 |
-| Shenzhen    | Asia     | 2026-12-04 00:00:00 |              90 |                 8.3 |                -8.2 |              116   |             0.6 |
-| Hamburg     | Europe   | 2026-12-04 00:00:00 |              90 |                 8.7 |                -7.9 |              350.8 |            -1.9 |
-| Rotterdam   | Europe   | 2026-12-04 00:00:00 |              90 |                17.3 |                -1.9 |              930   |            -4.5 |
-| Santos      | Americas | 2026-12-04 00:00:00 |              90 |                 5.9 |                -6.9 |              385.4 |           -11.6 |
-| Alexandria  | MEA      | 2026-12-04 00:00:00 |              90 |                 3.3 |               -19.9 |              135.3 |           -11.9 |
-| Mersin      | MEA      | 2026-12-04 00:00:00 |              90 |                 2.9 |               -28.9 |               75.4 |           -12.7 |
-| Felixstowe  | Europe   | 2026-12-04 00:00:00 |              90 |                 1.9 |               -22   |               57.1 |           -21.5 |
-| Shanghai    | Asia     | 2026-12-04 00:00:00 |              90 |                28.3 |               -23.8 |             1296.1 |           -24.8 |
-| Jebel Ali   | MEA      | 2026-12-04 00:00:00 |              90 |                 1.8 |               -87.1 |              105.1 |           -84.1 |
-| Odesa       | Europe   | 2026-12-04 00:00:00 |              90 |                 0   |                 —   |                0   |          -100   |
+| Nhava Sheva | Asia     | 2026-12-11 00:00:00 |              90 |                 7.9 |               120.6 |              473.6 |            38.6 |
+| Singapore   | Asia     | 2026-12-11 00:00:00 |              90 |                34.1 |               -15.3 |             2713.7 |            13.8 |
+| Gdansk      | Europe   | 2026-12-11 00:00:00 |              90 |                 2.5 |               -11.7 |              273   |             9.1 |
+| Long Beach  | Americas | 2026-12-11 00:00:00 |              90 |                 5.5 |                 5.1 |              569.8 |             6.2 |
+| Busan       | Asia     | 2026-12-11 00:00:00 |              90 |                28   |               -11.9 |              403.6 |             4.4 |
+| New York    | Americas | 2026-12-11 00:00:00 |              90 |                 5.7 |               -10.9 |              283.2 |             1.8 |
+| Shenzhen    | Asia     | 2026-12-11 00:00:00 |              90 |                 8.3 |                -9   |              115.3 |            -0.5 |
+| Rotterdam   | Europe   | 2026-12-11 00:00:00 |              90 |                17.4 |                -0.5 |              921.4 |            -5.5 |
+| Hamburg     | Europe   | 2026-12-11 00:00:00 |              90 |                 8.5 |                -8.7 |              333.7 |            -6   |
+| Alexandria  | MEA      | 2026-12-11 00:00:00 |              90 |                 3.2 |               -19.8 |              141.7 |            -6.8 |
+| Santos      | Americas | 2026-12-11 00:00:00 |              90 |                 5.8 |                -8.1 |              392.8 |           -10.2 |
+| Mersin      | MEA      | 2026-12-11 00:00:00 |              90 |                 3   |               -28.2 |               74.2 |           -13.4 |
+| Shanghai    | Asia     | 2026-12-11 00:00:00 |              90 |                28.3 |               -24   |             1265.5 |           -25.2 |
+| Felixstowe  | Europe   | 2026-12-11 00:00:00 |              90 |                 1.9 |               -21.6 |               51.7 |           -29.1 |
+| Jebel Ali   | MEA      | 2026-12-11 00:00:00 |              90 |                 1.8 |               -87.3 |              103.2 |           -84.1 |
+| Odesa       | Europe   | 2026-12-11 00:00:00 |              90 |                 0   |                 —   |                0   |          -100   |
 
 
 ## 12 · NETWORK EXPOSURE TO REAL PORT TRENDS — SYNTHETIC ⋈ REAL
@@ -292,21 +292,21 @@
 
 | port_name   | region   |   shipments_180d |   cbm_180d |   share_of_book_pct |   real_calls_yoy_pct | real_world_signal            |
 |:------------|:---------|-----------------:|-----------:|--------------------:|---------------------:|:-----------------------------|
-| Rotterdam   | Europe   |              794 |     15,123 |                21.9 |                 -1.9 | stable                       |
-| Shanghai    | Asia     |              657 |     11,923 |                17.3 |                -23.8 | !! declining traffic         |
-| Hamburg     | Europe   |              442 |      8,437 |                12.2 |                 -7.9 | !  softening                 |
+| Rotterdam   | Europe   |              794 |     15,123 |                21.9 |                 -0.5 | stable                       |
+| Shanghai    | Asia     |              657 |     11,923 |                17.3 |                -24   | !! declining traffic         |
+| Hamburg     | Europe   |              442 |      8,437 |                12.2 |                 -8.7 | !  softening                 |
 | Odesa       | Europe   |              448 |      7,974 |                11.6 |                  —   | baseline too short           |
-| Long Beach  | Americas |              245 |      4,462 |                 6.5 |                  3.4 | stable                       |
-| Shenzhen    | Asia     |              177 |      3,387 |                 4.9 |                 -8.2 | !  softening                 |
-| Nhava Sheva | Asia     |              145 |      2,919 |                 4.2 |                112.6 | ▲ surging (congestion watch) |
-| New York    | Americas |              161 |      2,868 |                 4.2 |                -13.4 | !! declining traffic         |
-| Felixstowe  | Europe   |              127 |      2,492 |                 3.6 |                -22   | !! declining traffic         |
-| Busan       | Asia     |               96 |      2,176 |                 3.2 |                -11.5 | !! declining traffic         |
-| Mersin      | MEA      |              109 |      2,061 |                 3   |                -28.9 | !! declining traffic         |
-| Gdansk      | Europe   |               80 |      1,521 |                 2.2 |                -12.9 | !! declining traffic         |
-| Alexandria  | MEA      |               80 |      1,521 |                 2.2 |                -19.9 | !! declining traffic         |
-| Singapore   | Asia     |               66 |      1,264 |                 1.8 |                -14.6 | !! declining traffic         |
-| Jebel Ali   | MEA      |               45 |        832 |                 1.2 |                -87.1 | !! declining traffic         |
+| Long Beach  | Americas |              245 |      4,462 |                 6.5 |                  5.1 | stable                       |
+| Shenzhen    | Asia     |              177 |      3,387 |                 4.9 |                 -9   | !  softening                 |
+| Nhava Sheva | Asia     |              145 |      2,919 |                 4.2 |                120.6 | ▲ surging (congestion watch) |
+| New York    | Americas |              161 |      2,868 |                 4.2 |                -10.9 | !! declining traffic         |
+| Felixstowe  | Europe   |              127 |      2,492 |                 3.6 |                -21.6 | !! declining traffic         |
+| Busan       | Asia     |               96 |      2,176 |                 3.2 |                -11.9 | !! declining traffic         |
+| Mersin      | MEA      |              109 |      2,061 |                 3   |                -28.2 | !! declining traffic         |
+| Gdansk      | Europe   |               80 |      1,521 |                 2.2 |                -11.7 | !! declining traffic         |
+| Alexandria  | MEA      |               80 |      1,521 |                 2.2 |                -19.8 | !! declining traffic         |
+| Singapore   | Asia     |               66 |      1,264 |                 1.8 |                -15.3 | !! declining traffic         |
+| Jebel Ali   | MEA      |               45 |        832 |                 1.2 |                -87.3 | !! declining traffic         |
 
 
 ## 13 · CHOKEPOINT EXPOSURE — HOW MUCH OF OUR BOOK SAILS THROUGH EACH STRAIT?
@@ -315,14 +315,14 @@
 
 | chokepoint           |   lanes |   shipments_180d |   cbm_180d |   share_of_book_pct |   transits_per_day |   transits_yoy_pct | real_world_signal                      |
 |:---------------------|--------:|-----------------:|-----------:|--------------------:|-------------------:|-------------------:|:---------------------------------------|
-| Dover Strait         |       9 |             1287 |     24,585 |                71.3 |               35.6 |                0.6 | stable                                 |
-| Gibraltar Strait     |       8 |             1126 |     21,717 |                63   |               31.6 |               -2.5 | stable                                 |
-| Suez Canal           |       7 |              941 |     18,038 |                52.3 |               13.2 |               36.9 | ▲ transits rising                      |
-| Bab el-Mandeb Strait |       7 |              941 |     18,038 |                52.3 |                5.5 |              -16.6 | !  transits falling                    |
-| Malacca Strait       |       5 |              751 |     14,288 |                41.4 |               59.8 |               -3.2 | stable                                 |
-| Bosporus Strait      |       3 |              292 |      4,985 |                14.5 |                5.6 |              -45   | !! transits collapsing — re-route risk |
-| Oresund Strait       |       2 |              236 |      4,510 |                13.1 |                4.6 |              -12.6 | !  transits falling                    |
-| Strait of Hormuz     |       2 |              190 |      3,750 |                10.9 |                0.3 |              -98   | !! transits collapsing — re-route risk |
+| Dover Strait         |       9 |             1287 |     24,585 |                71.3 |               35.6 |               -0.7 | stable                                 |
+| Gibraltar Strait     |       8 |             1126 |     21,717 |                63   |               31.5 |               -2.5 | stable                                 |
+| Suez Canal           |       7 |              941 |     18,038 |                52.3 |               13.5 |               42   | ▲ transits rising                      |
+| Bab el-Mandeb Strait |       7 |              941 |     18,038 |                52.3 |                5.5 |              -12.6 | !  transits falling                    |
+| Malacca Strait       |       5 |              751 |     14,288 |                41.4 |               60.1 |               -2.7 | stable                                 |
+| Bosporus Strait      |       3 |              292 |      4,985 |                14.5 |                5.4 |              -46.4 | !! transits collapsing — re-route risk |
+| Oresund Strait       |       2 |              236 |      4,510 |                13.1 |                4.7 |              -11.9 | !  transits falling                    |
+| Strait of Hormuz     |       2 |              190 |      3,750 |                10.9 |                0.3 |              -97.8 | !! transits collapsing — re-route risk |
 
 
 ## 13_door_to_door_routing
