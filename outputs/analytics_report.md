@@ -1,6 +1,6 @@
 # Freight Network Analytics — Query Results
 
-*Generated 2026-12-22 21:51 · real data through **2026-12-18***
+*Generated 2026-12-29 22:38 · real data through **2026-12-25***
 
 <details><summary><b>Port codes used in this report</b></summary>
 
@@ -78,8 +78,8 @@
 
 | stage                                | location   |   observations |   median_days |   p90_days |   worst_case_days |   p90_to_median_ratio |
 |:-------------------------------------|:-----------|---------------:|--------------:|-----------:|------------------:|----------------------:|
-| DEPARTED → TRANSSHIPMENT_IN          | NLRTM      |            727 |          7.96 |      28.08 |              28.4 |                   3.5 |
-| DEPARTED → ARRIVED                   | GBFXT      |             91 |         27.58 |      27.88 |              27.9 |                   1   |
+| DEPARTED → TRANSSHIPMENT_IN          | NLRTM      |            726 |          7.96 |      28.08 |              28.4 |                   3.5 |
+| DEPARTED → ARRIVED                   | GBFXT      |             92 |         27.58 |      27.88 |              27.9 |                   1   |
 | TRANSSHIPMENT_OUT → ARRIVED          | NLRTM      |          1,738 |         13.08 |      18.5  |              32.7 |                   1.4 |
 | TRANSSHIPMENT_OUT → ARRIVED          | DEHAM      |            969 |          9.67 |      17.13 |              21.8 |                   1.8 |
 | TRANSSHIPMENT_OUT → ARRIVED          | CNSHA      |            311 |         14.75 |      16.96 |              20.7 |                   1.1 |
@@ -87,11 +87,11 @@
 | TRANSSHIPMENT_OUT → ARRIVED          | USLGB      |            208 |         12.6  |      14.73 |              17.3 |                   1.2 |
 | DEPARTED → ARRIVED                   | USNYC      |            418 |         10.54 |      12.54 |              15.6 |                   1.2 |
 | DEPARTED → TRANSSHIPMENT_IN          | TRMER      |            582 |          3.08 |       9.04 |               9.4 |                   2.9 |
-| DEPARTED → ARRIVED                   | DEHAM      |             69 |          3.92 |       7.75 |               7.9 |                   2   |
+| DEPARTED → ARRIVED                   | DEHAM      |             68 |          3.92 |       7.75 |               7.9 |                   2   |
 | BOOKED → CARGO_RECEIVED              | SGSIN      |            210 |          3.23 |       6.04 |               7.5 |                   1.9 |
-| TRANSSHIPMENT_IN → TRANSSHIPMENT_OUT | NLRTM      |            582 |          1.25 |       6    |              13.7 |                   4.8 |
+| TRANSSHIPMENT_IN → TRANSSHIPMENT_OUT | NLRTM      |            583 |          1.25 |       6    |              13.7 |                   4.8 |
 | DEPARTED → TRANSSHIPMENT_IN          | SGSIN      |          1,437 |          4.83 |       5.92 |               6.4 |                   1.2 |
-| BOOKED → CARGO_RECEIVED              | TRMER      |            306 |          3.33 |       5.79 |               8.5 |                   1.7 |
+| BOOKED → CARGO_RECEIVED              | TRMER      |            307 |          3.33 |       5.76 |               8.5 |                   1.7 |
 | BOOKED → CARGO_RECEIVED              | EGALY      |            204 |          3.13 |       5.61 |               7.6 |                   1.8 |
 
 
@@ -101,12 +101,12 @@
 
 | segment              |   customers |   shipments |      revenue_usd |   revenue_share_pct |   class_a_customers |   class_b_customers |   class_c_customers |
 |:---------------------|------------:|------------:|-----------------:|--------------------:|--------------------:|--------------------:|--------------------:|
-| Champion             |          16 |        2658 |      4.63929e+06 |                52.4 |                  16 |                   0 |                   0 |
-| Core                 |          23 |         959 |      1.54298e+06 |                17.4 |                   7 |                  10 |                   6 |
+| Champion             |          17 |        2870 |      4.99734e+06 |                56.4 |                  17 |                   0 |                   0 |
+| Core                 |          23 |         779 |      1.23872e+06 |                14   |                   7 |                   9 |                   7 |
 | At Risk (high value) |          11 |         613 |      1.11686e+06 |                12.6 |                  11 |                   0 |                   0 |
-| Dormant              |          14 |         413 | 680107           |                 7.7 |                   3 |                   8 |                   3 |
-| Loyal                |           9 |         338 | 521161           |                 5.9 |                   5 |                   3 |                   1 |
-| New / Developing     |           7 |         219 | 361511           |                 4.1 |                   1 |                   4 |                   2 |
+| Dormant              |          14 |         413 | 667403           |                 7.5 |                   2 |                   9 |                   3 |
+| Loyal                |           9 |         340 | 536095           |                 6   |                   5 |                   4 |                   0 |
+| New / Developing     |           6 |         185 | 305497           |                 3.4 |                   1 |                   3 |                   2 |
 
 
 ## 05_cohort_retention
@@ -268,22 +268,22 @@
 
 | port_name   | region   | data_through        |   days_observed |   ctr_calls_per_day |   ctr_calls_yoy_pct |   cargo_kt_per_day |   cargo_yoy_pct |
 |:------------|:---------|:--------------------|----------------:|--------------------:|--------------------:|-------------------:|----------------:|
-| Nhava Sheva | Asia     | 2026-12-18 00:00:00 |              90 |                 7.9 |               123.9 |              472.5 |            40.4 |
-| Gdansk      | Europe   | 2026-12-18 00:00:00 |              90 |                 2.5 |               -12.4 |              266.2 |             9.4 |
-| Long Beach  | Americas | 2026-12-18 00:00:00 |              90 |                 5.5 |                 6.5 |              569.8 |             8.3 |
-| Busan       | Asia     | 2026-12-18 00:00:00 |              90 |                28.1 |               -10.9 |              409.5 |             6.8 |
-| Singapore   | Asia     | 2026-12-18 00:00:00 |              90 |                34.2 |               -14.5 |             2551.8 |             6.5 |
-| New York    | Americas | 2026-12-18 00:00:00 |              90 |                 5.8 |               -11.9 |              282   |            -0.6 |
-| Shenzhen    | Asia     | 2026-12-18 00:00:00 |              90 |                 8.3 |                -9.7 |              114.4 |            -2.1 |
-| Hamburg     | Europe   | 2026-12-18 00:00:00 |              90 |                 8.4 |               -10.1 |              331.3 |            -5.6 |
-| Rotterdam   | Europe   | 2026-12-18 00:00:00 |              90 |                17.4 |                -1   |              910.9 |            -6.3 |
-| Santos      | Americas | 2026-12-18 00:00:00 |              90 |                 5.8 |                -9.1 |              390   |            -9.4 |
-| Felixstowe  | Europe   | 2026-12-18 00:00:00 |              90 |                 1.9 |               -23.3 |               65.1 |           -10.4 |
-| Alexandria  | MEA      | 2026-12-18 00:00:00 |              90 |                 3.2 |               -22.8 |              140.5 |           -10.8 |
-| Mersin      | MEA      | 2026-12-18 00:00:00 |              90 |                 2.9 |               -28.5 |               74.9 |           -14.3 |
-| Shanghai    | Asia     | 2026-12-18 00:00:00 |              90 |                28.5 |               -23.3 |             1240.3 |           -25.3 |
-| Jebel Ali   | MEA      | 2026-12-18 00:00:00 |              90 |                 1.8 |               -86.8 |              106   |           -83.7 |
-| Odesa       | Europe   | 2026-12-18 00:00:00 |              90 |                 0   |                 —   |                0   |          -100   |
+| Nhava Sheva | Asia     | 2026-12-25 00:00:00 |              90 |                 7.8 |               127.7 |              474.5 |            41.6 |
+| Singapore   | Asia     | 2026-12-25 00:00:00 |              90 |                34.1 |               -14.9 |             2937.3 |            22.7 |
+| Gdansk      | Europe   | 2026-12-25 00:00:00 |              90 |                 2.6 |                -8   |              264.5 |            11.5 |
+| Long Beach  | Americas | 2026-12-25 00:00:00 |              90 |                 5.4 |                 5.7 |              565.4 |             9.6 |
+| Busan       | Asia     | 2026-12-25 00:00:00 |              90 |                28   |               -11.7 |              411.3 |             6.1 |
+| New York    | Americas | 2026-12-25 00:00:00 |              90 |                 5.6 |               -10.3 |              276   |            -0.1 |
+| Shenzhen    | Asia     | 2026-12-25 00:00:00 |              90 |                 8.3 |               -13.8 |              113.9 |            -5.7 |
+| Rotterdam   | Europe   | 2026-12-25 00:00:00 |              90 |                17   |                -0.7 |              886.4 |            -5.9 |
+| Hamburg     | Europe   | 2026-12-25 00:00:00 |              90 |                 8.3 |                -9.7 |              326.3 |            -5.9 |
+| Alexandria  | MEA      | 2026-12-25 00:00:00 |              90 |                 3.2 |               -22.6 |              142.4 |            -7.4 |
+| Santos      | Americas | 2026-12-25 00:00:00 |              90 |                 5.8 |                -8.3 |              393.5 |            -7.9 |
+| Mersin      | MEA      | 2026-12-25 00:00:00 |              90 |                 3   |               -26.4 |               75.5 |           -16.3 |
+| Felixstowe  | Europe   | 2026-12-25 00:00:00 |              90 |                 1.8 |               -25.1 |               60.2 |           -16.8 |
+| Shanghai    | Asia     | 2026-12-25 00:00:00 |              90 |                28.5 |               -23.2 |             1223.5 |           -25.2 |
+| Jebel Ali   | MEA      | 2026-12-25 00:00:00 |              90 |                 1.8 |               -86.6 |              107.2 |           -83.6 |
+| Odesa       | Europe   | 2026-12-25 00:00:00 |              90 |                 0   |                 —   |                0   |          -100   |
 
 
 ## 12 · NETWORK EXPOSURE TO REAL PORT TRENDS — SYNTHETIC ⋈ REAL
@@ -292,21 +292,21 @@
 
 | port_name   | region   |   shipments_180d |   cbm_180d |   share_of_book_pct |   real_calls_yoy_pct | real_world_signal            |
 |:------------|:---------|-----------------:|-----------:|--------------------:|---------------------:|:-----------------------------|
-| Rotterdam   | Europe   |              794 |     15,123 |                21.9 |                 -1   | stable                       |
-| Shanghai    | Asia     |              657 |     11,923 |                17.3 |                -23.3 | !! declining traffic         |
-| Hamburg     | Europe   |              442 |      8,437 |                12.2 |                -10.1 | !! declining traffic         |
+| Rotterdam   | Europe   |              794 |     15,123 |                21.9 |                 -0.7 | stable                       |
+| Shanghai    | Asia     |              657 |     11,923 |                17.3 |                -23.2 | !! declining traffic         |
+| Hamburg     | Europe   |              442 |      8,437 |                12.2 |                 -9.7 | !  softening                 |
 | Odesa       | Europe   |              448 |      7,974 |                11.6 |                  —   | baseline too short           |
-| Long Beach  | Americas |              245 |      4,462 |                 6.5 |                  6.5 | stable                       |
-| Shenzhen    | Asia     |              177 |      3,387 |                 4.9 |                 -9.7 | !  softening                 |
-| Nhava Sheva | Asia     |              145 |      2,919 |                 4.2 |                123.9 | ▲ surging (congestion watch) |
-| New York    | Americas |              161 |      2,868 |                 4.2 |                -11.9 | !! declining traffic         |
-| Felixstowe  | Europe   |              127 |      2,492 |                 3.6 |                -23.3 | !! declining traffic         |
-| Busan       | Asia     |               96 |      2,176 |                 3.2 |                -10.9 | !! declining traffic         |
-| Mersin      | MEA      |              109 |      2,061 |                 3   |                -28.5 | !! declining traffic         |
-| Gdansk      | Europe   |               80 |      1,521 |                 2.2 |                -12.4 | !! declining traffic         |
-| Alexandria  | MEA      |               80 |      1,521 |                 2.2 |                -22.8 | !! declining traffic         |
-| Singapore   | Asia     |               66 |      1,264 |                 1.8 |                -14.5 | !! declining traffic         |
-| Jebel Ali   | MEA      |               45 |        832 |                 1.2 |                -86.8 | !! declining traffic         |
+| Long Beach  | Americas |              245 |      4,462 |                 6.5 |                  5.7 | stable                       |
+| Shenzhen    | Asia     |              177 |      3,387 |                 4.9 |                -13.8 | !! declining traffic         |
+| Nhava Sheva | Asia     |              145 |      2,919 |                 4.2 |                127.7 | ▲ surging (congestion watch) |
+| New York    | Americas |              161 |      2,868 |                 4.2 |                -10.3 | !! declining traffic         |
+| Felixstowe  | Europe   |              127 |      2,492 |                 3.6 |                -25.1 | !! declining traffic         |
+| Busan       | Asia     |               96 |      2,176 |                 3.2 |                -11.7 | !! declining traffic         |
+| Mersin      | MEA      |              109 |      2,061 |                 3   |                -26.4 | !! declining traffic         |
+| Gdansk      | Europe   |               80 |      1,521 |                 2.2 |                 -8   | !  softening                 |
+| Alexandria  | MEA      |               80 |      1,521 |                 2.2 |                -22.6 | !! declining traffic         |
+| Singapore   | Asia     |               66 |      1,264 |                 1.8 |                -14.9 | !! declining traffic         |
+| Jebel Ali   | MEA      |               45 |        832 |                 1.2 |                -86.6 | !! declining traffic         |
 
 
 ## 13 · CHOKEPOINT EXPOSURE — HOW MUCH OF OUR BOOK SAILS THROUGH EACH STRAIT?
@@ -339,7 +339,7 @@
 | CNSHA → Poltava |      3 | CNSHA → SGSIN → EGALY → UAODS ⇒ Poltava | UAODS     | truck         |           32 |         134.6 |                    0 |   182.6 |
 | CNSZX → Poltava |      1 | CNSZX → SGSIN → EGALY → UAODS ⇒ Poltava | UAODS     | truck         |           30 |         129.3 |                    0 |   174.3 |
 | CNSZX → Poltava |      2 | CNSZX → CNSHA → EGALY → UAODS ⇒ Poltava | UAODS     | truck         |           33 |         128.9 |                    0 |   178.4 |
-| CNSZX → Poltava |      3 | CNSZX → SGSIN → DEHAM → PLGDN ⇒ Poltava | PLGDN     | rail          |           40 |         127.3 |                    3 |   187.3 |
+| CNSZX → Poltava |      3 | CNSZX → SGSIN → DEHAM → PLGDN ⇒ Poltava | PLGDN     | rail          |           38 |         127.3 |                    1 |   184.3 |
 
 
 ## 14 · DOOR-TO-DOOR ROUTING — MULTIMODAL PATHFINDING (OPTIONAL EXTENSION)
@@ -356,4 +356,4 @@
 | CNSHA → Poltava |      3 | CNSHA → SGSIN → EGALY → UAODS ⇒ Poltava | UAODS     | truck         |           32 |         134.6 |                    0 |   182.6 |
 | CNSZX → Poltava |      1 | CNSZX → SGSIN → EGALY → UAODS ⇒ Poltava | UAODS     | truck         |           30 |         129.3 |                    0 |   174.3 |
 | CNSZX → Poltava |      2 | CNSZX → CNSHA → EGALY → UAODS ⇒ Poltava | UAODS     | truck         |           33 |         128.9 |                    0 |   178.4 |
-| CNSZX → Poltava |      3 | CNSZX → SGSIN → DEHAM → PLGDN ⇒ Poltava | PLGDN     | rail          |           40 |         127.3 |                    3 |   187.3 |
+| CNSZX → Poltava |      3 | CNSZX → SGSIN → DEHAM → PLGDN ⇒ Poltava | PLGDN     | rail          |           38 |         127.3 |                    1 |   184.3 |
